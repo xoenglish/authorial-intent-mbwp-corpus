@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset or working paper, please cite it using the metadata below."
+title: "From Blank Sheet to Resonating Chord: Authorial-Intent Pragmatics, Character-Register Orchestration, and Schema-Driven L2 Acquisition (MBWP) Across a 4.84-Million-Sentence Multimodal English Corpus"
+authors:
+  - family-names: "Lee"
+    given-names: "Owen"
+    orcid: "https://orcid.org/0009-0003-8638-2870"
+    affiliation: "XO English Corpus Research Group"
+date-released: "2026-12-24"
+version: "1.0.0"
+license: "CC-BY-4.0"
+url: "https://www.xoenglish.com/research/authorial-intent-mbwp-corpus-study/"
+repository-code: "https://github.com/xoenglish/authorial-intent-mbwp-corpus"
+doi: "10.17613/tt5e5-zbk55"
